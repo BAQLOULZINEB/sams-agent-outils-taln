@@ -86,8 +86,8 @@ pip install numpy pandas scikit-learn matplotlib openpyxl
 | Recalculer le kappa de l'audit humain | `python audit/calculer_kappa.py` |
 | Reconstruire le site en ligne | `python dashboard/construire_site_vercel.py` |
 
-**Relancer toute l'expérience (avec le LLM)** : ouvrir `Projet10_Agent_Outils_TALN.ipynb` dans Google Colab, choisir un GPU T4,
-puis *Exécution › Tout exécuter*. Compter 15 à 25 minutes par configuration LLM ; les résultats sont sauvegardés dans Google Drive
+**Relancer toute l'expérience (avec le LLM)** : ouvrir `Projet10_Agent_Outils_TALN_simple_execute_Colab.ipynb` dans Google Colab, choisir un GPU T4,
+puis *Exécution › Tout exécuter*. Le fichier contient déjà les sorties de l'exécution sur Colab (résultats de l'article). Compter 15 à 25 minutes par configuration LLM ; les résultats sont sauvegardés dans Google Drive
 pour reprendre en cas de coupure.
 
 ---
@@ -108,7 +108,8 @@ pour reprendre en cas de coupure.
 
 ```
 Projet10_Agent_Outils_TALN/
-├── Projet10_Agent_Outils_TALN.ipynb   notebook unique : exécution finale sur GPU, commentée étape par étape
+├── Projet10_Agent_Outils_TALN_simple_execute_Colab.ipynb  notebook final simplifié (méthode des TP 1-7), exécuté sur Colab T4
+├── Projet10_Agent_Outils_TALN.ipynb                       notebook complet, source du code de la plateforme SAMS
 ├── demo_pas_a_pas.py                  démonstration en 7 étapes dans le terminal
 ├── dashboard/                         plateforme SAMS (serveur Python + interface React)
 │   ├── serveur.py                     charge le code du notebook et sert l'interface
